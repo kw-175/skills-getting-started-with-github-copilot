@@ -74,6 +74,39 @@ section h3 {
   margin-bottom: 8px;
 }
 
+.activity-card h5 {
+  margin: 12px 0 6px;
+}
+
+.participant-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.participant-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.participant-list li:last-child {
+  border-bottom: none;
+}
+
+.participant-list button {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  background-color: #b71c1c;
+  font-size: 14px;
+}
+
+.participant-list button:hover {
+  background-color: #8e0000;
+}
+
 .form-group {
   margin-bottom: 15px;
 }
